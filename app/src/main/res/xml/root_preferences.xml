@@ -1,0 +1,17 @@
+<PreferenceScreen xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <EditTextPreference
+        app:defaultValue="es"
+        app:key="pais"
+        app:title="País"
+        app:useSimpleSummaryProvider="true" />
+
+    <ListPreference
+        app:defaultValue="mesvistes"
+        app:key="tipus_consulta"
+        app:title="Tipus Consulta"
+        app:entries="@array/tipus_consulta_noms"
+        app:entryValues="@array/tipus_consulta_valors"
+        app:useSimpleSummaryProvider="true" />
+
+</PreferenceScreen>
