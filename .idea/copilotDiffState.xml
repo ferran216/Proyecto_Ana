@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="$PROJECT_DIR$/settings.gradle.kts">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/settings.gradle.kts" />
+              <option name="originalContent" value="// Añadido para configurar repositorios de plugins y resolución de dependencias&#10;pluginManagement {&#10;    repositories {&#10;        google()&#10;        mavenCentral()&#10;        gradlePluginPortal()&#10;    }&#10;}&#10;&#10;dependencyResolutionManagement {&#10;    repositories {&#10;        google()&#10;        mavenCentral()&#10;    }&#10;}&#10;&#10;rootProject.name = &quot;Movies - copia&quot;&#10;include(&quot;:app&quot;)&#10;" />
+              <option name="updatedContent" value="// Añadido para configurar repositorios de plugins y resolución de dependencias&#10;pluginManagement {&#10;    repositories {&#10;        google()&#10;        mavenCentral()&#10;        gradlePluginPortal()&#10;    }&#10;}&#10;&#10;dependencyResolutionManagement {&#10;    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)&#10;    repositories {&#10;        google()&#10;        mavenCentral()&#10;    }&#10;}&#10;&#10;rootProject.name = &quot;Movies - copia&quot;&#10;include(&quot;:app&quot;)&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>

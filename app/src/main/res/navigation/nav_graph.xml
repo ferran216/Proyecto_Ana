@@ -1,28 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <navigation xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/nav_graph"
-    app:startDestination="@id/FirstFragment">
+    app:startDestination="@id/navigation_home">
 
     <fragment
-        android:id="@+id/FirstFragment"
-        android:name="com.example.movies.FirstFragment"
-        android:label="@string/first_fragment_label"
-        tools:layout="@layout/fragment_first">
+        android:id="@+id/navigation_home"
+        android:name="com.example.reusear.ui.fragments.HomeFragment"
+        android:label="@string/nav_home" />
 
-        <action
-            android:id="@+id/action_FirstFragment_to_SecondFragment"
-            app:destination="@id/SecondFragment" />
-    </fragment>
     <fragment
-        android:id="@+id/SecondFragment"
-        android:name="com.example.movies.SecondFragment"
-        android:label="@string/second_fragment_label"
-        tools:layout="@layout/fragment_second">
+        android:id="@+id/navigation_projects"
+        android:name="com.example.reusear.ui.fragments.ProjectsFragment"
+        android:label="@string/nav_projects" />
 
-        <action
-            android:id="@+id/action_SecondFragment_to_FirstFragment"
-            app:destination="@id/FirstFragment" />
-    </fragment>
+    <fragment
+        android:id="@+id/navigation_community"
+        android:name="com.example.reusear.ui.fragments.CommunityFragment"
+        android:label="@string/nav_community" />
+
+    <fragment
+        android:id="@+id/navigation_badges"
+        android:name="com.example.reusear.ui.fragments.BadgesFragment"
+        android:label="@string/nav_badges" />
+
+    <fragment
+        android:id="@+id/navigation_profile"
+        android:name="com.example.reusear.ui.fragments.ProfileFragment"
+        android:label="@string/nav_profile" />
+
 </navigation>
+

@@ -1,59 +1,7 @@
-    package com.example.movies;
+package com.example.movies;
 
+// ARCHIVO LEGACY - NO USAR
 
-    public class Movie {
-        private String title;
-        private String releaseDate;
-        private String overview;
-        private String posterPath;
-
-        public Movie(){}
-
-        public Movie(String title, String releaseDate, String overview, String posterPath) {
-            this.title = title;
-            this.releaseDate = releaseDate;
-            this.overview = overview;
-            this.posterPath = posterPath;
-        }
-        public String getTitle() {
-            return title;
-        }
-
-        public void setTitle(String title) {
-            this.title = title;
-        }
-
-        public String getReleaseDate() {
-            return releaseDate;
-        }
-
-        public void setReleaseDate(String releaseDate) {
-            this.releaseDate = releaseDate;
-        }
-
-        public String getOverview() {
-            return overview;
-        }
-
-        public void setOverview(String overview) {
-            this.overview = overview;
-        }
-
-        public String getPosterPath() {
-            return posterPath;
-        }
-
-        public void setPosterPath(String posterPath) {
-            this.posterPath = posterPath;
-        }
-
-        @Override
-        public String toString() {
-            return "Movie{" +
-                    "title='" + title + '\'' +
-                    ", releaseDate='" + releaseDate + '\'' +
-                    ", overview='" + overview + '\'' +
-                    ", posterPath='" + posterPath + '\'' +
-                    '}';
-        }
-    }
+public class Movie {
+    // Legacy model - not used
+}
